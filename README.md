@@ -1,5 +1,7 @@
 # Vue & React 水印组件
 
+[![License: MITNC-1.1](https://img.shields.io/badge/License-MITNC--1.1-red.svg)](https://github.com/the-shop/mitnc/blob/v1.1/LICENSE)
+
 ## 简介
 
 该仓库提供了用于 Vue 和 React 的 **水印组件**。这是一个轻量级解决方案，用于在任何 Vue 或 React 项目中快速添加水印。
